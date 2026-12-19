@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/waline?utm_campaign=waline)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/waline-1?utm_campaign=waline)
 
 ![Waline logo (upstream project logo)](https://raw.githubusercontent.com/INAPP-Mobile/waline/main/assets/waline-logo.png)
 
