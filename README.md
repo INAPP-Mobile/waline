@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/waline-1?utm_campaign=waline)
 
-![Waline logo (upstream project logo)](assets/waline-logo.png)
+<img src="assets/waline-logo.png" width="240" alt="Waline logo (upstream project logo)" />
 
 Waline is a simple, safe comment system for blogs and static sites (3.1k+ GitHub stars) — an open-source Disqus alternative with markdown comments, likes, pageview counters, emoji reactions, social login, and a moderation dashboard. Visitors can comment with just a nickname and email; no visitor account is required.
 
