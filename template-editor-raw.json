@@ -1,0 +1,1 @@
+{"JWT_TOKEN":{"description":"Secret key used to sign Waline login tokens. Generated once; you never need to type it.","value":"${{secret(32)}}"}}
